@@ -1,2 +1,3 @@
-# POC
-Path of Crafting (POC) - free desktop tool for Path of Exile 2. Not affiliated with Grinding Gear Games.
+# Path of Crafting (POC)
+
+Path of Crafting (POC) is a free desktop tool for Path of Exile 2. Prototype coming soon. Not affiliated with Grinding Gear Games.
