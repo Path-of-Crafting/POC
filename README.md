@@ -10,19 +10,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Path-of-Crafting/POC/releases/latest"><img src="https://img.shields.io/badge/Download-0.1.0%20for%20Windows-2ea44f?logo=github" alt="Download POC 0.1.0 for Windows"></a>
+  <a href="https://github.com/Path-of-Crafting/POC/releases/latest"><img src="https://img.shields.io/badge/Download-0.2.0%20for%20Windows-2ea44f?logo=github" alt="Download POC 0.2.0 for Windows"></a>
   <a href="https://ko-fi.com/Poc264545"><img src="https://img.shields.io/badge/Support-Ko--fi-f0b429?logo=kofi&logoColor=white" alt="Support on Ko-fi"></a>
   <a href="https://github.com/Path-of-Crafting/POC/issues"><img src="https://img.shields.io/badge/Feedback-Issues-6e5494?logo=github" alt="Feedback"></a>
 </p>
 
-> **Status: prototype 0.1.0 is out, the first public build.** Free, for Windows: [download it here](https://github.com/Path-of-Crafting/POC/releases/latest).
+> **Status: prototype 0.2.0 is out**: the DPS of each skill, your build's total DPS in Compare, a “Calculate without” box, Path of Building for more skills, and a “Vote for features” tab ([release notes](https://github.com/Path-of-Crafting/POC/releases/tag/v0.2.0)). Free, for Windows: [download it here](https://github.com/Path-of-Crafting/POC/releases/latest).
 > POC is a fan project. It is not affiliated with or endorsed by Grinding Gear Games.
 
 ## How to install
 
 POC runs on Windows.
 
-1. Download **POC-Setup-0.1.0.exe** from the [Releases](https://github.com/Path-of-Crafting/POC/releases/latest) page.
+1. Download **POC-Setup-0.2.0.exe** from the [Releases](https://github.com/Path-of-Crafting/POC/releases/latest) page.
 2. Run it. The installer is in English (French available), needs no administrator rights, and adds POC to your Start menu.
 3. Microsoft Defender SmartScreen may show “Windows protected your PC”, because the app is not signed. If you trust where you got it, select **More info**, then **Run anyway**.
 
@@ -48,7 +48,6 @@ Download <b>POC.zip</b> from the same page, extract <b>all</b> its files into a 
 
 ## Coming next
 
-- **The next update**: your build's total DPS (all its skills together), a “Calculate without” box, Path of Building for more skills, and a “Vote for next features” tab.
 - **Pick a skill, and the engine builds around it**: supports, gear and passives.
 - **Price your items, spend your budget well, crafting steps**, and more, listed on the app's “Coming soon” page.
 
