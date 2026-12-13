@@ -1,0 +1,65 @@
+Copyright (c) 2026 Path of Crafting. All rights reserved.
+
+POC is free to use but it is not open source. This repository, the POC
+application, its releases, its name, its logo and its assets are covered by
+the agreement below.
+
+PATH OF CRAFTING (POC) - END USER LICENSE AGREEMENT
+
+Please read this agreement before installing Path of Crafting ("POC", "the software").
+By installing or using POC, you accept it. If you do not, do not install or use it.
+
+1. Free licence
+POC is free. You may install and use it on your own computers for your own play.
+Donations (for example through Ko-fi) are voluntary and unlock nothing.
+
+2. What you may not do
+The software stays the property of its author. You may not sell, rent or
+redistribute POC, nor publish a modified copy, nor decompile, disassemble or
+reverse-engineer it, except where the law or a third-party licence listed in
+section 8 expressly allows it.
+
+3. Estimates, not guarantees
+Damage, defence, cost and time figures shown by POC are estimates computed
+from public game data and from the build you load. They may be wrong or
+incomplete, especially after a game patch. The game decides. Check before
+spending in-game currency or real money on a decision.
+
+4. No warranty
+POC is provided "as is", without warranty of any kind, express or implied,
+including fitness for a particular purpose and absence of errors.
+
+5. Limitation of liability
+To the extent permitted by applicable law, the author is not liable for any
+loss or damage arising from the use of POC or from the inability to use it,
+including the loss of in-game items, currency, progress or account access.
+Nothing in this agreement limits rights that the law of your country gives you
+and that cannot be waived.
+
+6. Path of Exile and Grinding Gear Games
+POC is an unofficial fan-made tool. It is neither affiliated with nor endorsed
+by Grinding Gear Games. Path of Exile and its content are trademarks and
+property of Grinding Gear Games. You remain responsible for respecting the
+Path of Exile Terms of Use. POC never sends anything to the game client
+except, at your request, a single copy command (Ctrl+C) per action.
+
+7. Your data and updates
+POC keeps your builds and settings on your computer. On its own it only
+contacts GitHub, to show the passive tree images and to check for updates;
+details are in the "About" page of the app. An update is downloaded only from
+the official GitHub page of POC, checked by signature, and installed only when
+you click to install it.
+
+8. Third-party components
+POC includes components under their own licences (for example Qt for Python
+under the LGPL, fonts under the SIL Open Font License, and Path of Building
+Community 0.23.1 under the MIT licence, used as a last resort for
+calculations, its base64.lua under the LGPL). Their notices are
+installed with POC, in the "Licences" folder, and their terms prevail for
+those components.
+
+9. Changes
+A new version of POC may come with a new version of this agreement, shown
+again at installation.
+
+Page of the project: https://github.com/Path-of-Crafting/POC
