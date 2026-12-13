@@ -72,6 +72,10 @@ Found a bug or have an idea? [Open an issue](https://github.com/Path-of-Crafting
 
 POC is free. If it helps you, you can support its development on [Ko-fi](https://ko-fi.com/Poc264545). Donations are voluntary and unlock nothing.
 
+## License
+
+POC is free to use, but it is not open source: all rights reserved. You may not sell, redistribute, modify, decompile or republish it. Full terms: [LICENSE](LICENSE).
+
 ---
 
-<sub>Path of Exile 2 is a trademark of Grinding Gear Games. All game names and data belong to their respective owners. Path of Building is MIT-licensed. POC is provided under its own licence, shown at installation.</sub>
+<sub>Path of Exile 2 is a trademark of Grinding Gear Games. All game names and data belong to their respective owners. Path of Building is MIT-licensed. POC: all rights reserved, see [LICENSE](LICENSE).</sub>
