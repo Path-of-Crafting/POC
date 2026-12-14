@@ -6,23 +6,25 @@
 
 <p align="center">
   A free desktop companion for <b>Path of Exile 2</b>: paste an item, see what it really changes for your build.<br>
-  Our own engine computes the numbers, and every limit is stated. When POC can't count everything yet, the figure is marked <i>partial</i> or <i>approximate</i> and lists what it leaves out; when it can't calculate a skill or a modifier yet, Path of Building 0.25.0 (included) serves as a last resort.
+  Our own engine computes the numbers, and every limit is stated. When POC can't count everything yet, the figure is marked <i>partial</i> or <i>approximate</i> and lists what it leaves out.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Path-of-Crafting/POC/releases/latest"><img src="https://img.shields.io/badge/Download-0.2.2%20for%20Windows-2ea44f?logo=github" alt="Download POC 0.2.2 for Windows"></a>
+  <a href="https://github.com/Path-of-Crafting/POC/releases/latest"><img src="https://img.shields.io/badge/Download-0.2.3%20for%20Windows-2ea44f?logo=github" alt="Download POC 0.2.3 for Windows"></a>
   <a href="https://ko-fi.com/Poc264545"><img src="https://img.shields.io/badge/Support-Ko--fi-f0b429?logo=kofi&logoColor=white" alt="Support on Ko-fi"></a>
   <a href="https://github.com/Path-of-Crafting/POC/issues"><img src="https://img.shields.io/badge/Feedback-Issues-6e5494?logo=github" alt="Feedback"></a>
 </p>
 
-> **Status: prototype 0.2.2 is out, the Duelist & Shadow update**: their new 1.0 skills are calculated (dual wield included), load your character straight from Path of Building with its new gems, the 1.0 weapons and uniques, Pathfinder Concoctions, and cleaner screens ([release notes](https://github.com/Path-of-Crafting/POC/releases/tag/v0.2.2)). **On 0.2.1? Click Update in the app.** **On 0.2.0 or older? Install 0.2.2 once by hand**; after that, the Update button does it for you. Free, for Windows: [download it here](https://github.com/Path-of-Crafting/POC/releases/latest).
+> **Update failed in POC 0.2.2 or older? Install 0.2.3 once by hand: [download the 0.2.3 setup](https://github.com/Path-of-Crafting/POC/releases/download/v0.2.3/POC-Setup-0.2.3.exe).** Your settings are kept. From 0.2.3 on, if an update fails, POC opens this page for you.
+
+> **Status: prototype 0.2.3 is out**: faster DPS, My Build with side-by-side item comparison, a clearer passive tree, Orb of Storms, Lich, Ice Nova and Thunderstorm calculated, and much more ([release notes](https://github.com/Path-of-Crafting/POC/releases/tag/v0.2.3)). Free, for Windows: [download it here](https://github.com/Path-of-Crafting/POC/releases/latest).
 > POC is a fan project. It is not affiliated with or endorsed by Grinding Gear Games.
 
 ## How to install
 
 POC runs on Windows.
 
-1. Download **POC-Setup-0.2.2.exe** from the [Releases](https://github.com/Path-of-Crafting/POC/releases/latest) page.
+1. Download **POC-Setup-0.2.3.exe** from the [Releases](https://github.com/Path-of-Crafting/POC/releases/latest) page.
 2. Run it. The installer is in English (French, Japanese and Spanish available), needs no administrator rights, and adds POC to your Start menu.
 3. Microsoft Defender SmartScreen may show “Windows protected your PC”, because the app is not signed. If you trust where you got it, select **More info**, then **Run anyway**.
 4. If Microsoft Defender puts POC in quarantine (a false positive that unsigned apps built like POC sometimes get), open **Windows Security > Virus & threat protection > Protection history**, select the POC item, then **Actions > Restore**. Only download POC from this repository's Releases page.
