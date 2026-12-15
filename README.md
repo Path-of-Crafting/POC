@@ -5,8 +5,7 @@
 <h1 align="center">Path of Crafting (POC)</h1>
 
 <p align="center">
-  A free desktop companion for <b>Path of Exile 2</b>: paste an item, see what it really changes for your build.<br>
-  Our own engine computes the numbers, and every limit is stated. When POC can't count everything yet, the figure is marked <i>partial</i> or <i>approximate</i> and lists what it leaves out.
+  A free Windows companion for <b>Path of Exile 2</b>: paste an item, see what it really changes for your build.
 </p>
 
 <p align="center">
@@ -15,69 +14,30 @@
   <a href="https://github.com/Path-of-Crafting/POC/issues"><img src="https://img.shields.io/badge/Feedback-Issues-6e5494?logo=github" alt="Feedback"></a>
 </p>
 
-> **Update failed in POC 0.2.2 or older? Install 0.2.3 once by hand: [download the 0.2.3 setup](https://github.com/Path-of-Crafting/POC/releases/download/v0.2.3/POC-Setup-0.2.3.exe).** Your settings are kept. From 0.2.3 on, if an update fails, POC opens this page for you.
-
-> **Status: prototype 0.2.3 is out**: faster DPS, My Build with side-by-side item comparison, a clearer passive tree, Orb of Storms, Lich, Ice Nova and Thunderstorm calculated, and much more ([release notes](https://github.com/Path-of-Crafting/POC/releases/tag/v0.2.3)). Free, for Windows: [download it here](https://github.com/Path-of-Crafting/POC/releases/latest).
-> POC is a fan project. It is not affiliated with or endorsed by Grinding Gear Games.
-
-## How to install
-
-POC runs on Windows.
-
-1. Download **POC-Setup-0.2.3.exe** from the [Releases](https://github.com/Path-of-Crafting/POC/releases/latest) page.
-2. Run it. The installer is in English (French, Japanese and Spanish available), needs no administrator rights, and adds POC to your Start menu.
-3. Microsoft Defender SmartScreen may show “Windows protected your PC”, because the app is not signed. If you trust where you got it, select **More info**, then **Run anyway**.
-4. If Microsoft Defender puts POC in quarantine (a false positive that unsigned apps built like POC sometimes get), open **Windows Security > Virus & threat protection > Protection history**, select the POC item, then **Actions > Restore**. Only download POC from this repository's Releases page.
-
-POC opens in English. To switch to French, Chinese, Japanese or Spanish: **Settings > General > Language**, then restart POC.
-
-**Updates take one click.** When a new version is out, an **Update** button appears at the top of POC. It downloads the new version, checks that it really comes from us, installs it and reopens POC. Your settings are kept.
-
-To uninstall, use **Apps** in Windows Settings, like any other program.
-
-<details><summary>Prefer a portable ZIP?</summary>
-
-Download <b>POC.zip</b> from the same page, extract <b>all</b> its files into a folder and keep them together, then double-click <b>POC.exe</b>. To uninstall: <b>Settings &gt; Your data &gt; Uninstall</b>, then delete the folder.
-</details>
-
 ## What POC does
 
-- **Load your character.** Import your character in Path of Building, then one click in POC loads it, new 1.0 gems included (a Path of Building code works too).
-- **Compare an item.** Copy an item in game (Ctrl+C, or F2 with “Compare in game” on) or from trade, paste it into POC and pick a skill: see the damage (DPS) you gain or lose, net of the item you take off.
-- **See what a swap costs you.** Lost resistances, and skills granted by the item you remove, are named.
-- **What to reforge.** Pick a Rare item you wear: POC ranks its modifiers from the cheapest to the most costly to lose. The first one is the one to reforge.
-- **Your passive tree.** Find your best next points for damage, or pick passives and connect them to your tree by the shortest route.
-- **My build.** Import your build in one paste, or enter it by hand: class, ascendancy, skills and supports, items pasted from the game with Ctrl+C, and your campaign quest rewards.
-- **Craft.** Paste an item, tick the modifiers you want: POC finds the cheapest way to get there, with its cost and its chance.
-- **Made for patch 1.0.** The official 1.0 passive tree with every class; the new Duelist and Shadow skills, 1.0 weapons, uniques, supports and patch note changes; renamed gems keep their 1.0 names.
-- **Clear limits.** When POC can't read everything, you still get a figure, marked **partial** or **approximate**, with what it leaves out named next to it. Survival (how tanky you are) isn't calculated yet.
+- **Load your character** from Path of Building in one click, 1.0 gems included.
+- **Compare an item**: copy it in game (Ctrl+C) or from trade, paste it, see the DPS you gain or lose.
+- **What to reforge**: POC ranks your Rare item's modifiers from cheapest to costliest to lose.
+- **Your passive tree**: your best next points for damage.
+- **Craft**: tick the modifiers you want, POC finds the cheapest way there.
 
-## Coming next
+Made for patch 1.0. When POC can't count everything, the figure is marked **partial** and says what it leaves out.
 
-- **Pick a skill, and the engine builds around it**: supports, gear and passives.
-- **Price your items, spend your budget well, crafting steps**, and more, listed on the app's “Coming soon” page.
+## Install
 
-These are plans, not promises. Your feedback decides what comes first.
+1. Download **POC-Setup-0.2.3.exe** from [Releases](https://github.com/Path-of-Crafting/POC/releases/latest) and run it.
+2. If Windows shows “Windows protected your PC” (the app is not signed): **More info**, then **Run anyway**.
+3. Updates take one click: an **Update** button appears in POC when a new version is out.
+
+On 0.2.2 or older and the update fails? Install [0.2.3](https://github.com/Path-of-Crafting/POC/releases/download/v0.2.3/POC-Setup-0.2.3.exe) once by hand; your settings are kept.
 
 ## Privacy
 
-- POC runs on your PC and has no server. Your build and the items you paste are never sent anywhere.
-- On its own, POC only contacts GitHub: for the passive tree images (GGG's official export), for the version check (at startup, unless you turn it off in Settings) and for the update download, only when you click **Update**. GitHub sees your IP address.
-- Loading your character from Path of Building reads one file of Path of Building on your PC, only when you click the button; nothing is sent.
-- Your data stays in a local folder that POC can delete for you (**Settings > Your data**).
+POC runs on your PC, with no server: your build and items are never sent. It only contacts GitHub, for the tree images, the version check and updates.
 
-## Feedback
+## Feedback, support, license
 
-Found a bug or have an idea? [Open an issue](https://github.com/Path-of-Crafting/POC/issues). The app's feedback page can also prepare the report for you.
+[Open an issue](https://github.com/Path-of-Crafting/POC/issues) for a bug or an idea. POC is free; [Ko-fi](https://ko-fi.com/Poc264545) donations are voluntary and unlock nothing. Free to use, all rights reserved: [LICENSE](LICENSE).
 
-## Support
-
-POC is free. If it helps you, you can support its development on [Ko-fi](https://ko-fi.com/Poc264545). Donations are voluntary and unlock nothing.
-
-## License
-
-POC is free to use, but it is not open source: all rights reserved. You may not sell, redistribute, modify, decompile or republish it. Full terms: [LICENSE](LICENSE).
-
----
-
-<sub>Path of Exile 2 is a trademark of Grinding Gear Games. All game names and data belong to their respective owners. Path of Building is MIT-licensed. POC: all rights reserved, see [LICENSE](LICENSE).</sub>
+<sub>A fan project, not affiliated with or endorsed by Grinding Gear Games. Path of Exile 2 is a trademark of Grinding Gear Games. Path of Building is MIT-licensed.</sub>
