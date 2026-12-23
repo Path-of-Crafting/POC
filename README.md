@@ -5,13 +5,13 @@
 <h1 align="center">Path of Crafting (POC)</h1>
 
 <p align="center">
-  A free Windows companion for <b>Path of Exile 2</b>: paste an item, see what it really changes for your build.
+  A free Windows companion for <b>Path of Exile 2</b>: copy an item in game, see what it really changes for your build.
 </p>
 
 <h1 align="center">⬇️ <a href="https://github.com/Path-of-Crafting/POC/releases/latest/download/POC-Setup.exe">DOWNLOAD HERE</a></h1>
 
 <p align="center">
-  <b>Free, for Windows, no account.</b> Latest version: 0.2.6
+  <b>Free, for Windows, no account.</b> Latest version: 0.2.7
 </p>
 
 <p align="center">
@@ -22,6 +22,7 @@
 ## What POC does
 
 - **Load your character** from Path of Building in one click, 1.0 gems included.
+- **The overlay**: right over the game, one key shows what an item changes for your build, another shows its price. Copy several in the market, and the best one stays on top.
 - **Compare an item**: copy it in game (Ctrl+C) or from trade, see what it does to your damage and your survival.
 - **What to reforge**: POC ranks your Rare item's modifiers from cheapest to costliest to lose.
 - **Your passive tree**: your best next points for damage, with a progress bar and the time left.
@@ -39,7 +40,13 @@ Update failed on an older version? Install the [latest release](https://github.c
 
 ## Privacy
 
-POC runs on your PC, with no server: your build and items are never sent. It only contacts GitHub, for the tree images, the version check and updates.
+POC runs on your PC, with no server of its own, and never sends your build or your account. It contacts:
+
+- **GitHub**, for the tree images, the version check and updates;
+- **the official trade site**, only when the overlay looks up a price: it receives the item lines being searched;
+- **poe.ninja**, for public currency rates.
+
+When you press its key, the overlay copies the item under your cursor (one Ctrl+C) and reads it. It never plays for you.
 
 ## Feedback, support, license
 
