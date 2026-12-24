@@ -11,6 +11,7 @@
 - The last character you imported in Path of Building, or the last build you saved there, to fetch it and keep it up to date. You can turn the automatic update off.
 - The item under your cursor when you press the overlay key: a single Ctrl+C per press.
 - The title of the window in front, to know whether the game is active.
+- Whether the game runs as administrator, asked to Windows, so it can tell you why the overlay key does nothing.
 
 ## What POC never does
 - Read or change the game's memory or files.
@@ -23,7 +24,7 @@
 | GitHub | Tree images, updates | At launch, and when an update is available |
 | Official trade site | Price of an item: it receives the lines being searched | When you ask for a price |
 | poe.ninja | Public currency rates | When POC shows prices |
-| pobb.in | To read the build behind your link | When you paste a pobb.in link |
+| pobb.in, poe.ninja, maxroll.gg, pob.codes, poe2db.tw, pastebin.com, rentry.co | To read the build behind your link | When you paste a build link |
 
 Updates are signed: POC checks the signature before installing one, when you close the app.
 
